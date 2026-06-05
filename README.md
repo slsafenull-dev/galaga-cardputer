@@ -13,6 +13,11 @@ M5Stack Cardputer で動作するギャラガスタイルのシューティン�
 | `l` | 右移動 |
 | `a` | 弾を発射 / 画面遷移 |
 
+![Title Screen](screen_1.jpg)
+![Gameplay](screen_2.jpg)
+![Gameplay 2](screen_3.jpg)
+![Gameplay 3](screen_4.jpg)
+
 ## 必要なライブラリ
 
 - [M5Cardputer](https://github.com/m5stack/M5Cardputer)
